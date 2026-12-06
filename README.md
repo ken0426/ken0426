@@ -7,8 +7,8 @@
 ## GitHub Stats
 
 <p>
-  <img alt="Top Langs" height="150px" src="https://github-readme-stats-ken0426.vercel.app/api/top-langs/?username=ken0426&layout=compact&show_icons=true&theme=onedark" />
-  <img alt="GitHub Stats" height="150px" src="https://github-readme-stats-ken0426.vercel.app/api?username=ken0426&theme=onedark&show_icons=true&hide=stars,issues,contribs" />
+  <img alt="Top Langs" height="140" src="https://github-readme-stats-ken0426.vercel.app/api/top-langs/?username=ken0426&layout=compact&show_icons=true&theme=onedark" />
+  <img alt="GitHub Stats" height="140" src="https://github-readme-stats-ken0426.vercel.app/api?username=ken0426&theme=onedark&show_icons=true&hide=stars,issues,contribs" />
 </p>
 
 ## Trophies
